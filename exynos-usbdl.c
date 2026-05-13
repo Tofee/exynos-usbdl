@@ -7,6 +7,7 @@
 #include <stdint.h>
 #include <string.h>
 #include <assert.h>
+#include <unistd.h>
 #include "libusb-1.0/libusb.h"
 
 #define DEBUG	1
